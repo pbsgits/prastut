@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Greenfield High School</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo.png" alt="Greenfield logo" class="logo" onerror="this.style.display='none'">
+        <div>
+          <h1>Greenfield High School</h1>
+          <p class="tag">Inspiring learners. Building futures.</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#news">News</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Where curiosity grows into achievement</h2>
+          <p>At Greenfield we foster academic excellence, creativity, and character through a supportive community.</p>
+          <p class="hero-actions">
+            <a href="#admissions" class="btn">Apply now</a>
+            <a href="#academics" class="btn outline">Programs</a>
+          </p>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <div class="placeholder">Students learning together</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container cards">
+      <h3>About Us</h3>
+      <p class="lead">Greenfield High School is a co-educational institution serving grades 6–12. We believe in educating the whole child — academically, socially and emotionally.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <h4>Our Vision</h4>
+          <p>To create lifelong learners who contribute positively to society.</p>
+        </article>
+        <article class="card">
+          <h4>Mission</h4>
+          <p>Provide high-quality, inclusive education in a safe and stimulating environment.</p>
+        </article>
+        <article class="card">
+          <h4>Values</h4>
+          <p>Respect • Integrity • Curiosity • Resilience</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="academics" class="container split">
+      <div>
+        <h3>Academics & Programs</h3>
+        <p>We offer a balanced curriculum with Advanced Placement courses, STEM labs, arts, sports and vocational pathways.</p>
+        <ul>
+          <li>Advanced Placement (AP) and Honors</li>
+          <li>STEM and Robotics</li>
+          <li>Visual & Performing Arts</li>
+          <li>Career & Technical Education</li>
+        </ul>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="num">24</div>
+          <div class="label">AP Courses</div>
+        </div>
+        <div class="stat">
+          <div class="num">18</div>
+          <div class="label">Clubs</div>
+        </div>
+        <div class="stat">
+          <div class="num">95%</div>
+          <div class="label">Graduation rate</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="container admissions">
+      <h3>Admissions</h3>
+      <p>We welcome families to visit and apply. The admission cycle begins each January.</p>
+      <form class="admission-form" onsubmit="event.preventDefault(); alert('Application submitted (demo)')">
+        <label>Student name <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Grade applying for <select name="grade"><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+        <button class="btn">Submit Application</button>
+      </form>
+    </section>
+
+    <section id="news" class="container news">
+      <h3>News & Events</h3>
+      <ul class="news-list">
+        <li><strong>Science fair winners announced</strong> — Congratulations to our winners in the regional science fair.</li>
+        <li><strong>Open House</strong> — Join us on November 20th for tours and program talks.</li>
+        <li><strong>Winter concert</strong> — December 15th, 7pm in the auditorium.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact Us</h3>
+      <p>123 Greenfield Avenue, Springfield • (555) 123-4567 • info@greenfield.edu</p>
+      <iframe title="map" src="https://maps.google.com/maps?q=springfield&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Greenfield High School</h4>
+        <p>© <span id="year"></span> Greenfield High. All rights reserved.</p>
+      </div>
+      <div>
+        <h5>Quick links</h5>
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#admissions">Admissions</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h5>Follow us</h5>
+        <div class="socials">
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelector('.menu-toggle').addEventListener('click', function(){
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
